@@ -1,0 +1,6 @@
+experiments/
+logs/
+models/
+.vscode/
+.claude
+*.csv
